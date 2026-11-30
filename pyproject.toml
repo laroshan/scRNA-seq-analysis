@@ -1,0 +1,19 @@
+[project]
+name = "rp-pca-scaling"
+version = "0.1.0"
+description = "Random projection vs. PCA for single-cell RNA-seq at up to 250,000 cells"
+requires-python = ">=3.12,<3.13"
+# Step 1 (bridge: reproduce the lab's sorted-PBMC result) needs only these.
+# Step 2 (the Census dataset) will add scanpy, cellxgene-census and python-igraph.
+dependencies = [
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "pandas",
+    "umap-learn",
+    "matplotlib",
+    "psutil",
+]
+
+[tool.uv]
+package = false
